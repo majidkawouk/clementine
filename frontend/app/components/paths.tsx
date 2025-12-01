@@ -69,7 +69,7 @@ function SooPathCard() {
         DATA STRUCTURES AND ALGORITHMS(DSA)
       </h3>
       <hr className="border-gray-300 mb-4" />
-      <p className="text-gray-600 mb-6 text-base">cumming soon...</p>
+      <p className="text-gray-600 mb-6 text-base">coming soon...</p>
 
       <div className="flex justify-between items-center text-gray-700 border-t pt-4 mt-auto">
         <div className="flex items-center gap-1 text-sm">
